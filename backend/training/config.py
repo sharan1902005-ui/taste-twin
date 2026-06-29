@@ -1,0 +1,27 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent
+
+RAW = BASE_DIR / "raw"
+PROCESSED = BASE_DIR / "processed"
+
+ARTIFACTS = BASE_DIR / "artifacts"
+
+ENCODERS = ARTIFACTS / "encoders"
+MATRICES = ARTIFACTS / "matrices"
+MODELS = ARTIFACTS / "models"
+EMBEDDINGS = ARTIFACTS / "embeddings"
+METADATA = ARTIFACTS / "metadata"
+TASTE_MAP = ARTIFACTS / "taste_map"
+
+MIN_USER_RATINGS = 30
+MIN_ANIME_RATINGS = 100
+
+LATENT_DIM = 50
+
+RATINGS_CHUNK_SIZE = 1_000_000
+WRITE_MERGED = False
+
+TASTE_MAP_NEIGHBORS = 25
+TASTE_MAP_MIN_DIST = 0.15
+TASTE_MAP_CLUSTERS = 8

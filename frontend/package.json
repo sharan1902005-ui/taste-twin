@@ -10,7 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.101.2",
+    "@xyflow/react": "^12.11.1",
     "axios": "^1.18.1",
+    "framer-motion": "^12.42.0",
     "lucide-react": "^1.21.0",
     "plotly.js": "^3.6.0",
     "react": "^19.2.7",
